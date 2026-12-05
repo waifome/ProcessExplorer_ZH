@@ -1,0 +1,75 @@
+﻿Sysinternals 软件许可条款
+这些许可条款是您与 Sysinternals(微软公司的全资子公司)之间达成的协议。请仔细阅读。这些条款适用于您从 technet.microsoft.com/sysinternals 下载的软件,包括您收到该软件时所用的媒体(如果有)。这些条款也适用于任何 Sysinternals
+* 更新
+* 补充程序
+* 基于 Internet 的服务
+* 以及支持服务
+前提是这些项目附带其他条款。若有其他条款,则适用这些条款。
+使用本软件即表示您接受这些条款。如果您不接受这些条款,请勿使用本软件。
+如果您遵守这些许可条款,则享有以下权利。
+
+安装和使用权利
+
+您可以在您的设备上安装和使用任意数量的软件副本。
+
+许可范围
+
+本软件是授予许可,而非出售。本协议只授予您使用本软件的部分权利。Sysinternals 保留所有其他权利。除非适用法律赋予您更多权利(即使有此限制),否则您只能按本协议明确许可的方式使用本软件。使用时,您必须遵守软件中仅允许以特定方式使用的任何技术限制。您不得
+* 规避软件中的任何技术限制;
+* 反向工程、反编译或反汇编本软件,但仅限适用法律明确允许的范围(即使有此限制);
+* 制作超过本协议规定或适用法律允许数量的软件副本(即使有此限制);
+* 发布本软件供他人复制;
+* 出租、租赁或出借本软件;
+* 将本软件或本协议转让给任何第三方;或
+* 将本软件用于商业软件托管服务。
+
+敏感信息
+
+请注意,与其他捕获“进程状态”信息的调试工具类似,Sysinternals 工具保存的文件可能包含个人身份信息或其他敏感信息(例如用户名、密码、访问的文件路径和访问的注册表路径)。使用本软件即表示您确认已知晓此情况,并对通过使用本软件提供给 Microsoft 或任何其他方的任何个人身份信息或其他敏感信息承担全部责任。
+
+文档
+
+任何有权访问您的计算机或内部网络的人士,均可复制和使用本文档,以供内部参考之用。
+
+出口限制
+
+本软件受美国出口法律和法规的约束。您必须遵守适用于本软件的所有国内和国际出口法律和法规。这些法律包括对目的地、最终用户和最终用途的限制。有关详细信息,请参阅 www.microsoft.com/exporting。
+
+支持服务
+
+由于本软件系“按原样”提供,我们可能不为其提供支持服务。
+
+完整协议
+
+本协议以及您使用的补充程序、更新、基于 Internet 的服务和支持服务的条款,共同构成软件和支持服务的完整协议。
+
+适用法律
+
+美国。如果您在美国获得本软件,则华盛顿州法律管辖对本协议的解释,并适用于因违反本协议而产生的索赔,无论法律冲突原则如何。您所在州的法律管辖所有其他索赔,包括根据州消费者保护法、反不正当竞争法和侵权法提出的索赔。
+美国境外。如果您在任何其他国家/地区获得本软件,则适用该国家/地区的法律。
+
+法律效力
+
+本协议描述了某些法律权利。根据您所在国家/地区的法律,您可能拥有其他权利。对于向您提供本软件的一方,您也可能拥有相应权利。如果您的国家/地区法律不允许,本协议不会改变您根据该国法律所享有的权利。
+
+保证免责声明
+
+本软件按“原样”授予许可。您需自行承担使用风险。Sysinternals 不提供任何明示保证、担保或条件。您可能享有当地法律赋予的额外消费者权利,本协议无法改变这些权利。在您当地法律允许的范围内,Sysinternals 排除对适销性、特定用途适用性和不侵权的默示保证。
+
+补救措施和损害赔偿的限制与排除
+
+您只能就最高 5.00 美元的直接损害赔偿向 Sysinternals 及其供应商索赔。您不能就任何其他损害索赔,包括后果性损害、利润损失、特殊损害、间接损害或附带损害。
+此限制适用于
+* 与软件、第三方 Internet 站点上的服务或内容(包括代码)或第三方程序相关的任何事项;以及
+* 在适用法律允许的范围内,关于违反合同、违反保证、担保或条件、严格责任、过失或其他侵权行为的索赔。
+
+即使 Sysinternals 已知悉或应当知悉可能发生此类损害,此限制同样适用。上述限制或排除可能不适用于您,因为您的国家/地区可能不允许排除或限制附带、后果性或其他损害。
+请注意:由于本软件在加拿大魁北克省分发,本协议中的某些条款以法文列示如下。
+Remarque : Ce logiciel étant distribué au Québec, Canada, certaines des clauses dans ce contrat sont fournies ci-dessous en français.
+EXONÉRATION DE GARANTIE. Le logiciel visé par une licence est offert « tel quel ». Toute utilisation de ce logiciel est à votre seule risque et péril. Sysinternals n'accorde aucune autre garantie expresse. Vous pouvez bénéficier de droits additionnels en vertu du droit local sur la protection dues consommateurs, que ce contrat ne peut modifier. La ou elles sont permises par le droit locale, les garanties implicites de qualité marchande, d'adéquation à un usage particulier et d'absence de contrefaçon sont exclues.
+LIMITATION DES DOMMAGES-INTÉRÊTS ET EXCLUSION DE RESPONSABILITÉ POUR LES DOMMAGES. Vous pouvez obtenir de Sysinternals et de ses fournisseurs une indemnisation en cas de dommages directs uniquement à hauteur de 5,00 $ US. Vous ne pouvez prétendre à aucune indemnisation pour les autres dommages, y compris les dommages spéciaux, indirects ou accessoires et pertes de bénéfices.
+Cette limitation concerne :
+tout ce qui est relié au logiciel, aux services ou au contenu (y compris le code) figurant sur des sites Internet tiers ou dans des programmes tiers ; et
+les réclamations au titre de violation de contrat ou de garantie, ou au titre de responsabilité stricte, de négligence ou d'une autre faute dans la limite autorisée par la loi en vigueur.
+Elle s'applique également, même si Sysinternals connaissait ou devrait connaître l'éventualité d'un tel dommage. Si votre pays n'autorise pas l'exclusion ou la limitation de responsabilité pour les dommages indirects, accessoires ou de quelque nature que ce soit, il se peut que la limitation ou l'exclusion ci-dessus ne s'appliquera pas à votre égard.
+EFFET JURIDIQUE. Le présent contrat décrit certains droits juridiques. Vous pourriez avoir d'autres droits prévus par les lois de votre pays. Le présent contrat ne modifie pas les droits que vous confèrent les lois de votre pays si celles-ci ne le permettent pas.
